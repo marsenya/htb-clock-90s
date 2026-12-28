@@ -1,1 +1,11 @@
-
+*{margin:0;padding:0;box-sizing:border-box}
+html{height:100%;background:#010003}
+body{
+  position:fixed;inset:0;overflow:hidden;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background:linear-gradient(#000bc5 0 5.5%,#0009b6 11%,#00079c 25%,#000785 37.5%,#00046a 50%,#00044c 62.5%,#000234 75%,#00011a 87.5%,#010003);
+  -webkit-user-select:none;user-select:none;touch-action:manipulation;
+}
+#clock{display:block;width:100%;height:100%}
+body.idle{cursor:none}
+noscript{position:absolute;bottom:8px;width:100%;text-align:center;color:#fff;font-family:sans-serif}
