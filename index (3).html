@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000bc5">
+<title>Часы</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Координаты сняты с кадра видео 1280×720 -->
+<svg id="clock" viewBox="340 0 600 720" role="img" aria-label="Аналоговые часы">
+  <defs>
+    <radialGradient id="g">
+      <stop offset="0" stop-color="#4ab64a"/><stop offset=".3" stop-color="#2aa92b"/>
+      <stop offset=".75" stop-color="#019e04"/><stop offset="1" stop-color="#009300"/>
+    </radialGradient>
+  </defs>
+  <g fill="url(#g)">
+    <circle cx="640.5" cy="121" r="18"/><circle cx="887" cy="360" r="18"/>
+    <circle cx="641" cy="606" r="18"/><circle cx="401.5" cy="360" r="18"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="761.5" cy="154.5" r="6.5"/><circle cx="848" cy="243" r="6.5"/>
+    <circle cx="846" cy="481.5" r="6.5"/><circle cx="758" cy="568" r="6.5"/>
+    <circle cx="520" cy="572.5" r="6.5"/><circle cx="430" cy="484" r="6.5"/>
+    <circle cx="428.5" cy="240" r="6.5"/><circle cx="517" cy="150" r="6.5"/>
+  </g>
+  <!-- Цифры: переведены по контуру с эфирного кадра -->
+  <g transform="translate(644 363.5) scale(.7246 .678) translate(-309 -320) scale(.33333)" fill="none" stroke="#d4d8fb" stroke-width="21" stroke-linejoin="bevel">
+    <!-- 12 -->
+    <path d="M665 188L825 72V552"/>
+    <path d="M857 232C857 140 915 71 1002 71C1088 71 1152 140 1152 232C1152 278 1135 315 1103 357L932 543H1142"/>
+    <!-- 1 -->
+    <path d="M1176 305L1345 188V600"/>
+    <!-- 2 -->
+    <path d="M1308 577C1318 510 1365 459 1435 459C1508 459 1560 513 1560 578C1560 634 1533 672 1480 726L1364 854H1545"/>
+    <!-- 3 -->
+    <path d="M1421 725H1726L1562 927Q1578 912 1615 912C1688 918 1740 980 1740 1056C1740 1135 1678 1198 1592 1198Q1500 1198 1455 1150Q1420 1112 1420 1076"/>
+    <!-- 4 -->
+    <path d="M1503 1063L1302 1398H1655M1553 1206V1526"/>
+    <!-- 5 -->
+    <path d="M1435 1308H1188L1144 1493Q1182 1443 1260 1443C1346 1443 1406 1509 1406 1594C1406 1686 1329 1758 1236 1758C1167 1758 1108 1718 1088 1664Q1076 1634 1070 1632"/>
+    <!-- 6 -->
+    <path d="M1000 1299L815 1500"/>
+    <ellipse cx="932" cy="1642" rx="184" ry="196"/>
+    <!-- 7 -->
+    <path d="M470 1305H757L535 1745M556 1543H832"/>
+    <!-- 8 -->
+    <ellipse cx="400" cy="1131" rx="122" ry="93"/>
+    <ellipse cx="396" cy="1365" rx="169" ry="141"/>
+    <path d="M253 1228L399 1083"/>
+    <!-- 9 -->
+    <ellipse cx="302" cy="910" rx="187" ry="197"/>
+    <!-- 10 -->
+    <path d="M129 573L298 455V850"/>
+    <ellipse cx="424" cy="654" rx="187" ry="196"/>
+    <!-- 11 -->
+    <path d="M370 302L537 183V594M460 302L628 183V594"/>
+  </g>
+  <g id="hour" transform="rotate(209.5 641 361)"><rect x="635.25" y="169" width="11.5" height="211" fill="#fff"/></g>
+  <g id="minute" transform="rotate(354 641 361)"><rect x="636" y="140" width="10" height="240" fill="#fff"/></g>
+  <g id="second" transform="rotate(18 641 361)"><rect x="637.9" y="96" width="6.2" height="284" fill="#38823d"/></g>
+</svg>
+<noscript>Для работы часов включите JavaScript.</noscript>
+<script src="js/clock.js"></script>
+</body>
+</html>
